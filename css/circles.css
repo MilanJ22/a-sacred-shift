@@ -1,0 +1,421 @@
+/* =========================================
+   A SACRED SHIFT — circles.css
+   Styles for the Reflection Circles join page (/circles)
+   Builds on styles.css variables and components.
+   ========================================= */
+
+.c-section {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.c-lead {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--earth-mid);
+    max-width: 640px;
+    margin: -8px auto 0;
+}
+
+/* Hero */
+.c-hero {
+    padding: 170px 0 100px;
+    background: var(--cream);
+    text-align: center;
+}
+
+.c-pill {
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
+    background: var(--warm-white);
+    border: 1px solid var(--sand);
+    padding: 8px 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--forest);
+    margin-bottom: 30px;
+}
+
+.c-hero-heading {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    font-size: clamp(2.6rem, 6vw, 4.4rem);
+    line-height: 1.1;
+    color: var(--earth);
+    margin-bottom: 24px;
+}
+
+.c-hero-sub {
+    font-size: 1.08rem;
+    color: var(--earth-mid);
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+/* How it works */
+.c-how {
+    background: var(--warm-white);
+}
+
+.c-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 56px;
+    text-align: left;
+}
+
+.c-step {
+    background: var(--cream);
+    padding: 36px 32px;
+    border-top: 3px solid var(--sage);
+}
+
+.c-step-when {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--clay);
+    margin-bottom: 10px;
+}
+
+.c-step h3 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.c-step p:last-child {
+    color: var(--earth-mid);
+    font-size: 0.95rem;
+}
+
+/* Plans */
+.c-join {
+    background: var(--cream);
+}
+
+.c-plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 60px;
+    text-align: left;
+    align-items: stretch;
+}
+
+.c-plan {
+    position: relative;
+    background: var(--warm-white);
+    padding: 44px 36px 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.c-plan h3 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.c-plan-sub {
+    font-size: 0.85rem;
+    color: var(--earth-mid);
+    margin-top: 4px;
+}
+
+.c-price {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.c-price-amount {
+    font-family: var(--font-heading);
+    font-size: 3.2rem;
+    line-height: 1;
+}
+
+.c-price-period {
+    font-size: 0.9rem;
+    color: var(--earth-mid);
+}
+
+.c-save {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--sage);
+    margin-top: 6px;
+    min-height: 1.4em;
+}
+
+.c-list {
+    margin: 26px 0 32px;
+    flex: 1;
+}
+
+.c-list li {
+    display: flex;
+    gap: 12px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    padding: 9px 0;
+    border-bottom: 1px solid rgba(217, 195, 163, 0.5);
+}
+
+.c-list li:last-child {
+    border-bottom: none;
+}
+
+.c-list li::before {
+    content: '\2713';
+    color: var(--sage);
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.c-list li.c-plus::before {
+    content: '+';
+    color: var(--clay);
+}
+
+.c-plan .btn {
+    text-align: center;
+}
+
+/* Featured (6 months) */
+.c-plan--featured {
+    background: var(--clay);
+    color: #fff;
+}
+
+.c-plan--featured .c-plan-sub,
+.c-plan--featured .c-price-period {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.c-plan--featured .c-save {
+    color: var(--sand);
+}
+
+.c-plan--featured .c-list li {
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+.c-plan--featured .c-list li::before,
+.c-plan--featured .c-list li.c-plus::before {
+    color: var(--sand);
+}
+
+.c-tag {
+    position: absolute;
+    top: -14px;
+    left: 36px;
+    background: var(--earth);
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+}
+
+.c-tag--sage {
+    background: var(--forest);
+}
+
+/* Zelle + Founding */
+.c-zelle {
+    margin-top: 32px;
+    background: var(--warm-white);
+    padding: 28px 36px;
+    border-left: 3px solid var(--sage);
+    text-align: left;
+}
+
+.c-zelle p {
+    color: var(--earth-mid);
+    font-size: 0.95rem;
+}
+
+.c-zelle strong {
+    color: var(--earth);
+}
+
+.c-zelle a,
+.c-founding a,
+.c-faq a {
+    color: var(--clay);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.c-founding {
+    margin-top: 26px;
+    font-size: 0.9rem;
+    color: var(--earth-mid);
+}
+
+/* Year at a glance */
+.c-year {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 56px;
+    text-align: left;
+}
+
+.c-month {
+    background: var(--warm-white);
+    border: 1px solid var(--sand);
+    padding: 26px 26px 24px;
+}
+
+.c-m {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--clay);
+}
+
+.c-month h3 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 6px 0 8px;
+}
+
+.c-month p:last-child {
+    font-size: 0.9rem;
+    color: var(--earth-mid);
+}
+
+.c-month--first {
+    background: var(--forest);
+    border-color: var(--forest);
+    color: var(--warm-white);
+}
+
+.c-month--first .c-m {
+    color: var(--sand);
+}
+
+.c-month--first p:last-child {
+    color: rgba(253, 250, 246, 0.82);
+}
+
+/* FAQ */
+.c-faq-wrap {
+    background: var(--cream);
+}
+
+.c-faq {
+    max-width: 760px;
+    margin: 40px auto 0;
+    text-align: left;
+}
+
+.c-faq details {
+    background: var(--warm-white);
+    padding: 22px 28px;
+    margin-bottom: 12px;
+}
+
+.c-faq summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-weight: 700;
+    font-size: 0.98rem;
+}
+
+.c-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.c-faq summary::after {
+    content: '+';
+    color: var(--clay);
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+.c-faq details[open] summary::after {
+    content: '\2013';
+}
+
+.c-faq details p {
+    margin-top: 12px;
+    color: var(--earth-mid);
+    font-size: 0.95rem;
+}
+
+/* Closing */
+.c-closing {
+    background: var(--earth);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.c-closing p {
+    color: rgba(253, 250, 246, 0.7);
+    margin-bottom: 36px;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+    .c-steps,
+    .c-plans {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .c-plans {
+        gap: 36px;
+    }
+
+    .c-year {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .c-hero {
+        padding: 140px 0 80px;
+    }
+}
+
+@media (max-width: 640px) {
+    .c-section,
+    .c-closing {
+        padding: 72px 0;
+    }
+
+    .c-year {
+        grid-template-columns: 1fr;
+    }
+
+    .c-hero .c-brand,
+    .c-hero .rc-eyebrow-line {
+        display: none;
+    }
+
+    .c-plan {
+        padding: 40px 26px 32px;
+    }
+
+    .c-zelle {
+        padding: 24px;
+    }
+}

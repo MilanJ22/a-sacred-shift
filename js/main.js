@@ -5,7 +5,7 @@
 // Nav: apply scrolled style after 50px
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 50);
+    nav.classList.toggle('scrolled', nav.hasAttribute('data-solid') || window.scrollY > 50);
 });
 
 // Mobile nav toggle
